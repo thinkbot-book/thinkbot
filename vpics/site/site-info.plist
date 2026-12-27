@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Head</key>
+	<dict>
+		<key>Contact</key>
+		<string>Please contact me by telephone, fax or email.</string>
+		<key>Copyright</key>
+		<string></string>
+		<key>DefaultView</key>
+		<string>Classic.view</string>
+		<key>Description</key>
+		<string>This website is created by JetPhoto Server. You could prepare photo albums by JetPhoto Studio on you personal computer, and use WebSync to publish albums to Web. JetPhoto Server is a full-featured digital photo publishing service software. Everyone can establish his propertied photo website by JetPhoto Server quickly and freely. </string>
+		<key>Format</key>
+		<string>com.atomixtech.jetphoto.site-info.datalist</string>
+		<key>Language</key>
+		<string>English</string>
+		<key>NeedLogin</key>
+		<string>0</string>
+		<key>Title</key>
+		<string>My Photo Website</string>
+		<key>Version</key>
+		<string>1.0</string>
+		<key>WebURL</key>
+		<string></string>
+	</dict>
+	<key>Items</key>
+	<array/>
+</dict>
+</plist>
